@@ -1,0 +1,14 @@
+[
+    {
+        "id": 101,
+        "name": "Navigational System",
+        "type": "NS",
+        "status": "Operational"
+    },
+    {
+        "id": 102,
+        "name": "Navigational System",
+        "type": "NS",
+        "status": "Operational"
+    }
+]
