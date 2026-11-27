@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.5.1 (Python 3.12.10 on win32)" generated="2026-11-27T23:57:45.675190" rpa="false" schemaversion="5">
+<robot generator="Robot 7.5.1 (Python 3.12.10 on win32)" generated="2026-11-28T00:09:08.071547" rpa="false" schemaversion="5">
 <suite id="s1" name="Login" source="C:\pythonproject\Robot_Upi_Project\TestCases\login.robot">
 <test id="s1-t1" name="Verify Login Functionality" line="9">
 <kw name="Open Browser">
-<msg time="2026-11-27T23:57:45.771192" level="FAIL">No keyword with name 'Open Browser' found.</msg>
+<msg time="2026-11-28T00:09:08.172802" level="FAIL">No keyword with name 'Open Browser' found.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
-<status status="FAIL" start="2026-11-27T23:57:45.771192" elapsed="0.000000">No keyword with name 'Open Browser' found.</status>
+<status status="FAIL" start="2026-11-28T00:09:08.172802" elapsed="0.000000">No keyword with name 'Open Browser' found.</status>
 </kw>
 <kw name="Maximize Browser Window">
-<status status="NOT RUN" start="2026-11-27T23:57:45.771192" elapsed="0.000988"/>
+<status status="NOT RUN" start="2026-11-28T00:09:08.173785" elapsed="0.000000"/>
 </kw>
-<status status="FAIL" start="2026-11-27T23:57:45.769181" elapsed="0.002999">No keyword with name 'Open Browser' found.</status>
+<status status="FAIL" start="2026-11-28T00:09:08.168785" elapsed="0.006006">No keyword with name 'Open Browser' found.</status>
 </test>
-<status status="FAIL" start="2026-11-27T23:57:45.675190" elapsed="0.099013"/>
+<status status="FAIL" start="2026-11-28T00:09:08.071547" elapsed="0.105244"/>
 </suite>
 <statistics>
 <total>
@@ -26,7 +26,7 @@
 </suite>
 </statistics>
 <errors>
-<msg time="2026-11-27T23:57:45.767209" level="ERROR">Error in file 'C:\pythonproject\Robot_Upi_Project\TestCases\login.robot' on line 2: Importing library 'SeleniumLibrary' failed: ModuleNotFoundError: No module named 'SeleniumLibrary'
+<msg time="2026-11-28T00:09:08.163544" level="ERROR">Error in file 'C:\pythonproject\Robot_Upi_Project\TestCases\login.robot' on line 2: Importing library 'SeleniumLibrary' failed: ModuleNotFoundError: No module named 'SeleniumLibrary'
 Traceback (most recent call last):
   None
 PYTHONPATH:

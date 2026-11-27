@@ -9,7 +9,7 @@ ${BROWSER}    Chrome
 Verify Login Functionality
     Open Browser    ${URL}    ${BROWSER}
     Maximize Browser Window
-    #Input Text    name=q    Robot Framework
+    #Input Text    id=ti6dpd    Robot Framework
     #Click Button    name=btnK
     #Page Should Contain    Robot Framework
     #Close Browser
