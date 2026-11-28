@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.5.1 (Python 3.12.10 on win32)" generated="2026-11-27T23:12:37.168442" rpa="false" schemaversion="5">
+<robot generator="Robot 7.5.1 (Python 3.12.10 on win32)" generated="2026-11-28T19:37:23.627548" rpa="false" schemaversion="5">
 <suite id="s1" name="Test2" source="C:\pythonproject\Robot_API_Project\tests\test2.robot">
 <kw name="Create API Session" owner="equipment_keyword" type="SETUP">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-11-27T23:12:37.413520" level="INFO">Creating Session using : alias=Equipment_API, url=http://127.0.0.1:5000, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-11-28T19:37:23.833650" level="INFO">Creating Session using : alias=Equipment_API, url=http://127.0.0.1:5000, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>Equipment_API</arg>
 <arg>${BASE_URL}</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-11-27T23:12:37.413520" elapsed="0.000000"/>
+<status status="PASS" start="2026-11-28T19:37:23.833650" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-27T23:12:37.413520" elapsed="0.000000"/>
+<status status="PASS" start="2026-11-28T19:37:23.832648" elapsed="0.001002"/>
 </kw>
 <test id="s1-t1" name="Test Get All Equipment" line="6">
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Test1 Started</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2026-11-27T23:12:37.413520" elapsed="0.000000"/>
+<status status="PASS" start="2026-11-28T19:37:23.834639" elapsed="0.000000"/>
 </kw>
 <kw name="Get All Equipment" owner="equipment_keyword">
 <kw name="GET On Session" owner="RequestsLibrary">
-<msg time="2026-11-27T23:12:37.428501" level="INFO">GET Request : url=http://127.0.0.1:5000/api/equipment 
+<msg time="2026-11-28T19:37:23.842086" level="INFO">GET Request : url=http://127.0.0.1:5000/api/equipment 
  path_url=/api/equipment 
  headers={'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
  body=None 
  </msg>
-<msg time="2026-11-27T23:12:37.428501" level="INFO">GET Response : url=http://127.0.0.1:5000/api/equipment 
+<msg time="2026-11-28T19:37:23.842086" level="INFO">GET Response : url=http://127.0.0.1:5000/api/equipment 
  status=200, reason=OK 
- headers={'Server': 'Werkzeug/3.1.9 Python/3.12.10', 'Date': 'Fri, 27 Nov 2026 10:12:37 GMT', 'Content-Type': 'application/json', 'Content-Length': '318', 'Connection': 'close'} 
+ headers={'Server': 'Werkzeug/3.1.9 Python/3.12.10', 'Date': 'Sat, 28 Nov 2026 06:37:23 GMT', 'Content-Type': 'application/json', 'Content-Length': '318', 'Connection': 'close'} 
  body=[
   {
     "id": 101,
@@ -49,90 +49,131 @@
 ]
  
  </msg>
-<msg time="2026-11-27T23:12:37.429499" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<msg time="2026-11-28T19:37:23.842086" level="INFO">${response} = &lt;Response [200]&gt;</msg>
 <var>${response}</var>
 <arg>Equipment_API</arg>
 <arg>/api/equipment</arg>
 <arg>expected_status=200</arg>
 <doc>Sends a GET request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-11-27T23:12:37.413520" elapsed="0.015979"/>
+<status status="PASS" start="2026-11-28T19:37:23.836642" elapsed="0.006118"/>
 </kw>
 <return>
 <value>${response}</value>
-<status status="PASS" start="2026-11-27T23:12:37.429499" elapsed="0.000000"/>
+<status status="PASS" start="2026-11-28T19:37:23.842760" elapsed="0.000000"/>
 </return>
-<msg time="2026-11-27T23:12:37.429499" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<msg time="2026-11-28T19:37:23.842760" level="INFO">${response} = &lt;Response [200]&gt;</msg>
 <var>${response}</var>
-<status status="PASS" start="2026-11-27T23:12:37.413520" elapsed="0.015979"/>
+<status status="PASS" start="2026-11-28T19:37:23.835640" elapsed="0.007120"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
-<msg time="2026-11-27T23:12:37.430498" level="INFO">${data} = [{'id': 101, 'name': 'Navigational System', 'status': 'Operational', 'type': 'NS'}, {'id': 102, 'name': 'Navigational System', 'status': 'Operational', 'type': 'NS'}, {'id': 103, 'name': 'Navigational...</msg>
+<msg time="2026-11-28T19:37:23.842760" level="INFO">${data} = [{'id': 101, 'name': 'Navigational System', 'status': 'Operational', 'type': 'NS'}, {'id': 102, 'name': 'Navigational System', 'status': 'Operational', 'type': 'NS'}, {'id': 103, 'name': 'Navigational...</msg>
 <var>${data}</var>
 <arg>${response.json()}</arg>
 <doc>Returns the given values which can then be assigned to a variable.</doc>
-<status status="PASS" start="2026-11-27T23:12:37.429499" elapsed="0.000999"/>
+<status status="PASS" start="2026-11-28T19:37:23.842760" elapsed="0.000000"/>
 </kw>
 <kw name="Should Be Equal As Integers" owner="BuiltIn">
-<msg time="2026-11-27T23:12:37.431498" level="INFO">Argument types are:
+<msg time="2026-11-28T19:37:23.843758" level="INFO">Argument types are:
 &lt;class 'int'&gt;
 &lt;class 'str'&gt;</msg>
 <arg>${response.status_code}</arg>
 <arg>200</arg>
 <doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="PASS" start="2026-11-27T23:12:37.430498" elapsed="0.001000"/>
+<status status="PASS" start="2026-11-28T19:37:23.843758" elapsed="0.000000"/>
 </kw>
 <kw name="Length Should Be" owner="BuiltIn">
-<msg time="2026-11-27T23:12:37.432498" level="INFO">Length is 3.</msg>
+<msg time="2026-11-28T19:37:23.843758" level="INFO">Length is 3.</msg>
 <arg>${data}</arg>
 <arg>3</arg>
 <doc>Verifies that the length of the given item is correct.</doc>
-<status status="PASS" start="2026-11-27T23:12:37.431498" elapsed="0.001000"/>
+<status status="PASS" start="2026-11-28T19:37:23.843758" elapsed="0.000000"/>
 </kw>
-<status status="PASS" start="2026-11-27T23:12:37.413520" elapsed="0.018978"/>
+<status status="PASS" start="2026-11-28T19:37:23.833650" elapsed="0.010108"/>
 </test>
 <test id="s1-t2" name="TC1_BYID" line="12">
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Test2 Started</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2026-11-27T23:12:37.433499" elapsed="0.000000"/>
+<status status="PASS" start="2026-11-28T19:37:23.847755" elapsed="0.000000"/>
 </kw>
-<kw name="Get Equipment by id">
-<msg time="2026-11-27T23:12:37.436506" level="FAIL">No keyword with name 'Get Equipment by id' found. Did you try using keyword 'RequestsLibrary.GET' and forgot to use enough whitespace between keyword and arguments?</msg>
+<kw name="Get Equipment by id" owner="equipment_keyword">
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-11-28T19:37:23.850761" level="INFO">GET Request : url=http://127.0.0.1:5000/api/equipment 
+ path_url=/api/equipment 
+ headers={'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-11-28T19:37:23.850761" level="INFO">GET Response : url=http://127.0.0.1:5000/api/equipment 
+ status=200, reason=OK 
+ headers={'Server': 'Werkzeug/3.1.9 Python/3.12.10', 'Date': 'Sat, 28 Nov 2026 06:37:23 GMT', 'Content-Type': 'application/json', 'Content-Length': '318', 'Connection': 'close'} 
+ body=[
+  {
+    "id": 101,
+    "name": "Navigational System",
+    "status": "Operational",
+    "type": "NS"
+  },
+  {
+    "id": 102,
+    "name": "Navigational System",
+    "status": "Operational",
+    "type": "NS"
+  },
+  {
+    "id": 103,
+    "name": "Navigational System",
+    "status": "Operational",
+    "type": "NS"
+  }
+]
+ 
+ </msg>
+<msg time="2026-11-28T19:37:23.850761" level="INFO">${response} = &lt;Response [200]&gt;</msg>
 <var>${response}</var>
-<arg>103</arg>
+<arg>Equipment_API</arg>
+<arg>/api/equipment</arg>
+<arg>expected_status=${expected_status}</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-11-28T19:37:23.847755" elapsed="0.003006"/>
+</kw>
+<return>
+<value>${response}</value>
+<status status="PASS" start="2026-11-28T19:37:23.850761" elapsed="0.000000"/>
+</return>
+<msg time="2026-11-28T19:37:23.851757" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>101</arg>
 <arg>200</arg>
-<status status="FAIL" start="2026-11-27T23:12:37.436506" elapsed="0.000000">No keyword with name 'Get Equipment by id' found. Did you try using keyword 'RequestsLibrary.GET' and forgot to use enough whitespace between keyword and arguments?</status>
+<status status="PASS" start="2026-11-28T19:37:23.847755" elapsed="0.004002"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-11-28T19:37:23.851757" level="INFO">${data} = [{'id': 101, 'name': 'Navigational System', 'status': 'Operational', 'type': 'NS'}, {'id': 102, 'name': 'Navigational System', 'status': 'Operational', 'type': 'NS'}, {'id': 103, 'name': 'Navigational...</msg>
 <var>${data}</var>
 <arg>${response.json()}</arg>
 <doc>Returns the given values which can then be assigned to a variable.</doc>
-<status status="NOT RUN" start="2026-11-27T23:12:37.437501" elapsed="0.000000"/>
+<status status="PASS" start="2026-11-28T19:37:23.851757" elapsed="0.000000"/>
 </kw>
 <kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-11-28T19:37:23.851757" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
 <arg>${response.status_code}</arg>
 <arg>200</arg>
 <doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="NOT RUN" start="2026-11-27T23:12:37.438572" elapsed="0.000000"/>
+<status status="PASS" start="2026-11-28T19:37:23.851757" elapsed="0.000998"/>
 </kw>
-<kw name="Should Be Equal As Integers" owner="BuiltIn">
-<arg>${data}[id]</arg>
-<arg>101</arg>
-<doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="NOT RUN" start="2026-11-27T23:12:37.438572" elapsed="0.000000"/>
-</kw>
-<status status="FAIL" start="2026-11-27T23:12:37.432498" elapsed="0.006074">No keyword with name 'Get Equipment by id' found. Did you try using keyword 'RequestsLibrary.GET' and forgot to use enough whitespace between keyword and arguments?</status>
+<status status="PASS" start="2026-11-28T19:37:23.846755" elapsed="0.006000"/>
 </test>
-<status status="FAIL" start="2026-11-27T23:12:37.170437" elapsed="0.271065"/>
+<status status="PASS" start="2026-11-28T19:37:23.629549" elapsed="0.223206"/>
 </suite>
 <statistics>
 <total>
-<stat pass="1" fail="1" skip="0">All Tests</stat>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
 </total>
 <tag>
 </tag>
 <suite>
-<stat name="Test2" id="s1" pass="1" fail="1" skip="0">Test2</stat>
+<stat name="Test2" id="s1" pass="2" fail="0" skip="0">Test2</stat>
 </suite>
 </statistics>
 <errors>
